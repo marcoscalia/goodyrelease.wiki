@@ -11,6 +11,7 @@
 ## Bug risolti
 
 - La funzione "Inserisci articoli a zero" in inventario non funzionava.
+- Salvare un documento (ddt,doc. magazzino) provenente da un altro Store, lo spostava sullo store dove era fatta l'operazione.
 - Importazione DDT di carico non funzionava correttamente non caricando le giacenze.
 - In POS dopo aver creato il cliente, quest'ultimo non veniva selezionato automaticamente come in precedenza.
 - Cancellazione e salvataggio degli articoli resi più usabili.
