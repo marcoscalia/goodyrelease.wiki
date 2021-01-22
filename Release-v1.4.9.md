@@ -1,8 +1,9 @@
 # Release v1.4.9
 
 ## Novità
-- Aggiunta modalità reso Ecommerce("Documento di reso"/"R) e cambio merce da POS, fiscale e non fiscale, affinché le statistiche di vendita siano corrette.
+- Aggiunta modalità reso Ecommerce("Documento di reso"/"R) e cambio merce da POS, fiscale e non fiscale, affinché le statistiche di vendita siano corrette, e mantenere uno standard del processo di vendita e reso (senza passare da DDT ricevuto come consigliato fino a ora).
 - Migliorata gestione della memoria in varie parti del programma, rendendo il programma meno gravoso per il pc, e aumentando la velocità fino a cinque volte più veloce, su molte delle operazioni esistenti. Es. calcolo giacenze, caricamento documenti, caricamento movimenti di magazzino.
+- In POS il caricamento delle fatture e note di credito è stato ottimizzato per caricare solo quella creata, velocizzando l'operazione.
 - Lista articoli ottimizzata per un numero elevato di elementi on caricamento asincrono.
 - Selezione articoli ottimizzata per un numero elevato di elementi con caricamento asincrono.
 
