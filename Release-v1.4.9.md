@@ -6,7 +6,7 @@
 - In POS il caricamento delle fatture e note di credito è stato ottimizzato per caricare solo quella creata, velocizzando l'operazione.
 - Lista articoli ottimizzata per un numero elevato di elementi on caricamento asincrono.
 - Selezione articoli ottimizzata per un numero elevato di elementi con caricamento asincrono.
-
+- Aggiunta possibilità di inserire caratteri speciali nei codici delle anagrafiche senza causare problemi. Esempio: "*][!?$%".
 
 ## Bug risolti
 
