@@ -1,6 +1,7 @@
 # Release v1.4.9
 
 ## Novità
+- Aggiunta modalità reso commerce "R" e cambio merce da POS, fiscale e non fiscale.
 - Migliorata gestione della memoria in varie parti del programma, rendendo il programma meno gravoso per il pc, e aumentando la velocità fino a cinque volte più veloce, su molte delle operazioni esistenti. Es. calcolo giacenze, caricamento documenti, caricamento movimenti di magazzino.
 - Lista articoli ottimizzata per un numero elevato di elementi on caricamento asincrono.
 - Selezione articoli ottimizzata per un numero elevato di elementi con caricamento asincrono.
