@@ -10,6 +10,7 @@
 
 ## Bug risolti
 
+- Inserimento nuovo articolo in inventario creava un doppione per ogni salvataggio
 - La funzione "Inserisci articoli a zero" in inventario non funzionava.
 - Salvare un documento (ddt,doc. magazzino) proveniente da un altro Store, lo spostava sullo store dove era fatta l'operazione.
 - Importazione DDT di carico non funzionava correttamente non caricando le giacenze.
